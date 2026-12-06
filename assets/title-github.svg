@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90">
+  <defs>
+    <linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#D7E2EA" stop-opacity="0"/><stop offset="0.5" stop-color="#D7E2EA"/><stop offset="1" stop-color="#D7E2EA" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="60" y="44" width="880" height="2" rx="1" fill="#9DB4C4" fill-opacity="0.22"/>
+  <rect y="43" width="220" height="4" rx="2" fill="url(#sw)"><animate attributeName="x" from="-220" to="1000" dur="4.5s" repeatCount="indefinite"/></rect>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.8s" fill="freeze"/>
+    <rect x="377.0" y="17" width="246" height="56" rx="28" fill="#0C0C0C" stroke="#D7E2EA" stroke-opacity="0.4" stroke-width="1.5"><animate attributeName="stroke-opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite"/></rect>
+    <text x="504.0" y="53" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="8" fill="#D7E2EA" >GITHUB</text>
+  </g>
+</svg>
