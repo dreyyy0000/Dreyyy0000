@@ -1,65 +1,44 @@
-# 👨‍💻 Dreyyy
+# Andrey Lucas
 
 <p>
-  <b style="color:#00FFFF;">Desenvolvedor FullStack</b>
+  <strong>Desenvolvedor Full Stack em formação</strong>
 </p>
 
-Olá, me chamo Andrey Lucas, tenho 18 anos e sou de São Paulo. Concluí o ensino médio integrado ao curso técnico em Desenvolvimento Web. Atualmente, curso Análise e Desenvolvimento de Sistemas pela FullStack Turbo e ads na Fiap. Tenho grande interesse por tecnologia e estou em constante evolução na área. Possuo conhecimento em inglês básico para leitura e compreensão técnica.
+Olá! Me chamo **Andrey Lucas**, tenho 18 anos e sou de São Paulo, Brasil.
+
+Concluí o ensino médio integrado ao curso técnico em Desenvolvimento Web e atualmente curso **Análise e Desenvolvimento de Sistemas na FIAP**. Tenho interesse em tecnologia e desenvolvimento de software, buscando aprimorar minhas habilidades por meio de estudos e projetos práticos.
+
+Estou em constante evolução, com o objetivo de construir minha carreira como desenvolvedor Full Stack e futuramente atuar internacionalmente.
 
 <p align="left">
   <a href="https://www.instagram.com/dreyyy_0001/">
-    <img 
-      alt="Instagram" 
-      title="Me siga no Instagram" 
-      src="https://img.shields.io/badge/Instagram-FF0000?style=for-the-badge&logo=instagram&logoColor=white"
-    />
+    <img src="https://img.shields.io/badge/Instagram-Dreyyy__0001-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:Andreyyllucas@gmail.com">
-    <img 
-      alt="Email" 
-      title="Me envie um email" 
-      src="https://custom-icon-badges.demolab.com/badge/Mail-E61B23.svg?logo=mail&style=for-the-badge"
-    />
+    <img src="https://img.shields.io/badge/Gmail-Entre_em_contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-</p>
-
-### 🤖 Linguagens e Tecnologias
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="30px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="30px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="30px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="30px"/>
-  <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png" width="30px"/>
 </p>
 
 ---
 
-### 📊 Estatísticas
+### Linguagens e Tecnologias
 
-<p>
-<img 
-    align="left" 
-    alt="Github Stats" 
-    height="200"
-    style="padding-right: 10px;" 
-    src = "https://github-readme-stats-eight-theta.vercel.app/api?username=dreyyy0000&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-/>
-<img 
-    align="left" 
-    alt="Github Stats" 
-    height="200"
-    style="padding-right: 10px;" 
-    src = "https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dreyyy0000&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,python&theme=dark" alt="HTML5, CSS3, JavaScript, React e Python" />
+  <img src="https://img.shields.io/badge/Banco%20de%20Dados-4479A1?style=for-the-badge" alt="Banco de Dados" />
 </p>
 
+---
 
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dreyyy0000/dreyyy0000/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dreyyy0000/dreyyy0000/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dreyyy0000/dreyyy0000/output/github-contribution-grid-snake.svg">
-</picture>
+### Estatísticas do GitHub
 
+<div align="center">
+  <img width="49%" height="170" src="https://github-readme-stats.vercel.app/api?username=dreyyy0000&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img width="49%" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dreyyy0000&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Linguagens mais utilizadas" />
+</div>
 
+---
+
+<p align="center">
+  <sub>Desenvolvendo hoje as habilidades para construir o futuro.</sub>
 </p>
