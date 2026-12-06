@@ -1,43 +1,14 @@
-# Andrey Lucas
+<h1 align="center">👨‍💻 Andrey Lucas · Dreyyy</h1> <p align="center"> <b>Desenvolvedor Full Stack</b><br /> São Paulo, Brasil </p> <p align="center"> <a href="https://www.instagram.com/dreyyy_0001/"> <img alt="Instagram" title="Me siga no Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /> </a> <a href="mailto:andreyyllucas@gmail.com"> <img alt="Gmail" title="Me envie um e-mail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> </p>
+👋 Sobre mim
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+Drey!;Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;Transformando+ideias+em+solu%C3%A7%C3%B5es](https://readme-typing-svg.herokuapp.com/?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Ol%C3%A1%2C+eu+sou+Drey!;Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;Transformando+ideias+em+solu%C3%A7%C3%B5es)." alt="Olá, eu sou Drey!" />
-\</p>
+Olá! Sou o Andrey, desenvolvedor Full Stack de São Paulo. Tenho grande interesse por tecnologia e estou em constante evolução na área.
 
-\<p align="center">
-&#x20; \<strong>Desenvolvedor Full Stack em formação\</strong>
-\</p>
-
-Olá! Sou **Andrey Lucas**, tenho 18 anos e sou de São Paulo, Brasil.
-
-Concluí o ensino médio integrado ao curso técnico em Desenvolvimento Web e atualmente curso **Análise e Desenvolvimento de Sistemas na FIAP**. Tenho interesse em tecnologia e desenvolvimento de software, buscando aprimorar minhas habilidades por meio de estudos e projetos práticos.
-
-Estou em constante evolução, com o objetivo de construir minha carreira como desenvolvedor Full Stack e futuramente atuar internacionalmente.
-
-\<p align="center">   \<a href="[https://github.com/dreyyy0000](https://github.com/dreyyy0000)" target="\_blank">     \<img src="[https://cdn.simpleicons.org/github/FFFFFF](https://cdn.simpleicons.org/github/FFFFFF)" width="36" height="36" alt="GitHub" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<a href="[https://www.instagram.com/dreyyy_0001/](https://www.instagram.com/dreyyy_0001/)" target="\_blank">     \<img src="[https://cdn.simpleicons.org/instagram/E4405F](https://cdn.simpleicons.org/instagram/E4405F)" width="36" height="36" alt="Instagram" />   \</a> \</p>
-
-\<p align="center">   \<a href="mailto\:Andreyyllucas\@gmail.com">Andreyyllucas\@gmail.com\</a> \</p>
-
----
-
-### Linguagens e Tecnologias
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,python&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,python\&theme=dark)" alt="HTML5, CSS3, JavaScript, React e Python" />
-&#x20; \<img src="[https://img.shields.io/badge/Banco%20de%20Dados-4479A1?style=for-the-badge](https://img.shields.io/badge/Banco%20de%20Dados-4479A1?style=for-the-badge)" alt="Banco de Dados" />
-\</p>
-
----
-
-### Estatísticas do GitHub
-
-\<div align="center">
-&#x20; \<img height="170" width="49%" src="[https://github-readme-stats.vercel.app/api?username=dreyyy0000&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&cache_seconds=86400](https://github-readme-stats.vercel.app/api?username=dreyyy0000\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&hide_border=true\&cache_seconds=86400)" alt="Estatísticas do GitHub" />
-&#x20; \<img height="170" width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dreyyy0000&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&cache_seconds=86400](https://github-readme-stats.vercel.app/api/top-langs/?username=dreyyy0000\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=6\&cache_seconds=86400)" alt="Linguagens mais utilizadas" />
-\</div>
-
----
-
-\<p align="center">
-&#x20; \<sub>Desenvolvendo hoje as habilidades para construir o futuro.\</sub>
-\</p>
+🎓 Formação e idiomas
+Análise e Desenvolvimento de Sistemas (ADS) — FIAP (cursando)
+FullStack Turbo (cursando)
+Ensino Médio integrado ao Técnico em Desenvolvimento Web (concluído)
+Inglês — básico, para leitura e compreensão técnica
+🛠️ Tecnologias
+<p> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="48" height="48" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" title="React" width="48" height="48" /> </p>
+📊 Estatísticas do GitHub
+<p align="center"> <img height="200" alt="Estatísticas do GitHub" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dreyyy0000&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" /> <img height="200" alt="Linguagens mais usadas" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dreyyy0000&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" /> </p> <p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dreyyy0000/dreyyy0000/output/github-contribution-grid-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dreyyy0000/dreyyy0000/output/github-contribution-grid-snake.svg" /> <img alt="Gráfico de contribuições com animação de cobrinha" src="https://raw.githubusercontent.com/dreyyy0000/dreyyy0000/output/github-contribution-grid-snake.svg" /> </picture> </p>
